@@ -1,0 +1,58 @@
+[
+  {
+    "id": "0547955f-ce2e-4c46-83aa-862364b3b015",
+    "name": "Admin",
+    "email": "admin@quizarena.local",
+    "role": "admin",
+    "passwordHash": "$2a$10$pVo6LsV2lVsEBGvyJA8oHOPnDXMsYlwTuVcUgNxAEbEX3BmrFH682",
+    "elo": 1400,
+    "xp": 0,
+    "tier": "Gold",
+    "wins": 0,
+    "losses": 0,
+    "friends": [],
+    "requests": []
+  },
+  {
+    "id": "edfd7529-a8aa-4c74-8640-8d04738e16f0",
+    "name": "Demo",
+    "email": "demo@quizarena.local",
+    "role": "player",
+    "passwordHash": "$2a$10$W2FfTHKh3eKMGtyPcFGL1OG6i2t2xBxjL0DrIGvsUKp/PiY/eHIBG",
+    "elo": 1100,
+    "xp": 0,
+    "tier": "Bronze",
+    "wins": 0,
+    "losses": 0,
+    "friends": [],
+    "requests": []
+  },
+  {
+    "id": "f28260fd-8f34-45b4-b93d-10f7c71765c9",
+    "name": "Rival",
+    "email": "rival@quizarena.local",
+    "role": "player",
+    "passwordHash": "$2a$10$XfbZFzHv/kjM5SkS8kMkje1w5ShH2JSTpuVuZY0HPBomghOKKknbO",
+    "elo": 1150,
+    "xp": 0,
+    "tier": "Bronze",
+    "wins": 0,
+    "losses": 0,
+    "friends": [],
+    "requests": []
+  },
+  {
+    "id": "26ca0e25-54da-4a07-96e2-987e65c0f5f8",
+    "name": "Teacher",
+    "email": "teacher@quizarena.local",
+    "role": "teacher",
+    "passwordHash": "$2a$10$GwzbLvRi//dQKZ3oYJoryOpDJ4Lo1OOBwrnDChpAw983pYVQ9g50.",
+    "elo": 1200,
+    "xp": 0,
+    "tier": "Bronze",
+    "wins": 0,
+    "losses": 0,
+    "friends": [],
+    "requests": []
+  }
+]

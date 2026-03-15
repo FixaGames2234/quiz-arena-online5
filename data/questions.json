@@ -1,0 +1,3602 @@
+[
+  {
+    "id": 1,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 1)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 2,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 1)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 3,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 1)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 4,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 1)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 5,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 1)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 6,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 1)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 7,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 2)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 8,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 2)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 2)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 10,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 2)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 11,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 2)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 12,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 2)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 13,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 3)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 14,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 3)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 15,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 3)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 16,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 3)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 17,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 3)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 3)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 19,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 4)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 20,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 4)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 21,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 4)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 22,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 4)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 23,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 4)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 24,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 4)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 25,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 5)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 26,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 5)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 27,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 5)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 28,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 5)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 29,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 5)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 30,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 5)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 31,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 6)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 32,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 6)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 33,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 6)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 34,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 6)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 35,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 6)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 36,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 6)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 7)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 38,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 7)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 39,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 7)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 40,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 7)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 41,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 7)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 42,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 7)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 43,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 8)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 44,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 8)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 45,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 8)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 46,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 8)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 47,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 8)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 48,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 8)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 49,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 9)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 50,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 9)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 51,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 9)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 52,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 9)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 53,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 9)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 54,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 9)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 55,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 10)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 56,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 10)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 57,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 10)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 58,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 10)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 59,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 10)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 60,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 10)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 61,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 11)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 62,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 11)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 63,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 11)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 64,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 11)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 65,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 11)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 66,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 11)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 67,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 12)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 68,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 12)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 69,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 12)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 70,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 12)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 71,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 12)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 72,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 12)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 73,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 13)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 74,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 13)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 75,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 13)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 76,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 13)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 77,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 13)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 78,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 13)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 79,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 14)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 80,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 14)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 81,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 14)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 82,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 14)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 83,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 14)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 84,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 14)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 85,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 15)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 86,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 15)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 87,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 15)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 88,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 15)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 89,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 15)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 90,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 15)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 91,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 16)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 92,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 16)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 93,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 16)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 94,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 16)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 95,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 16)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 96,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 16)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 97,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 17)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 98,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 17)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 99,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 17)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 100,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 17)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 101,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 17)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 102,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 17)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 103,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 18)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 104,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 18)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 105,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 18)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 106,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 18)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 107,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 18)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 108,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 18)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 109,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 19)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 110,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 19)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 111,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 19)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 112,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 19)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 113,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 19)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 114,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 19)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 115,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 20)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 116,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 20)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 117,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 20)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 118,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 20)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 119,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 20)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 120,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 20)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 121,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 21)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 122,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 21)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 123,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 21)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 124,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 21)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 125,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 21)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 126,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 21)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 127,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 22)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 128,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 22)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 129,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 22)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 130,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 22)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 131,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 22)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 132,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 22)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 133,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 23)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 134,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 23)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 135,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 23)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 136,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 23)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 137,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 23)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 138,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 23)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 139,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 24)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 140,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 24)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 141,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 24)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 142,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 24)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 143,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 24)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 144,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 24)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 145,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 25)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 146,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 25)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 147,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 25)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 148,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 25)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 149,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 25)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 150,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 25)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 151,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 26)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 152,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 26)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 153,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 26)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 154,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 26)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 155,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 26)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 156,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 26)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 157,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 27)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 158,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 27)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 159,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 27)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 160,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 27)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 161,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 27)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 162,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 27)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 163,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 28)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 164,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 28)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 165,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 28)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 166,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 28)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 167,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 28)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 168,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 28)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 169,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 29)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 170,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 29)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 171,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 29)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 172,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 29)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 173,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 29)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 174,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 29)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 175,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 30)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 176,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 30)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 177,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 30)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 178,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 30)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 179,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 30)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 180,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 30)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 181,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 31)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 182,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 31)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 183,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 31)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 184,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 31)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 185,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 31)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 186,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 31)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 187,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 32)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 188,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 32)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 189,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 32)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 190,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 32)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 191,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 32)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 192,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 32)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 193,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 33)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 194,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 33)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 195,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 33)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 196,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 33)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 197,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 33)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 198,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 33)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 199,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 34)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 200,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 34)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 201,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 34)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 202,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 34)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 203,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 34)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 204,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 34)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 205,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 35)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 206,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 35)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 207,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 35)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 208,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 35)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 209,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 35)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 210,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 35)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 211,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 36)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 212,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 36)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 213,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 36)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 214,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 36)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 215,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 36)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 216,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 36)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 217,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 37)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 218,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 37)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 219,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 37)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 220,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 37)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 221,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 37)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 222,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 37)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 223,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 38)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 224,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 38)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 225,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 38)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 226,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 38)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 227,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 38)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 228,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 38)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 229,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 39)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 230,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 39)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 231,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 39)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 232,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 39)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 233,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 39)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 234,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 39)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 235,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 40)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 236,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 40)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 237,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 40)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 238,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 40)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 239,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 40)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 240,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 40)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 241,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 41)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 242,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 41)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 243,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 41)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 244,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 41)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 245,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 41)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 246,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 41)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 247,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 42)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 248,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 42)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 249,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 42)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 250,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 42)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 251,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 42)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 252,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 42)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 253,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 43)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 254,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 43)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 255,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 43)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 256,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 43)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 257,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 43)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 258,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 43)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 259,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 44)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 260,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 44)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 261,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 44)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 262,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 44)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 263,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 44)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 264,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 44)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 265,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 45)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 266,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 45)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 267,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 45)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 268,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 45)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 269,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 45)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 270,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 45)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 271,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 46)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 272,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 46)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 273,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 46)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 274,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 46)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 275,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 46)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 276,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 46)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 277,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 47)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 278,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 47)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 279,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 47)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 280,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 47)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 281,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 47)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 282,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 47)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 283,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 48)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 284,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 48)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 285,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 48)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 286,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 48)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 287,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 48)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 288,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 48)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 289,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 49)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 290,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 49)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 291,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 49)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 292,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 49)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 293,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 49)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 294,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 49)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 295,
+    "topic": "Joshua and Judges",
+    "prompt": "Which statement best explains the cycle shown in Judges? (Set 50)",
+    "options": [
+      "Israel sins, is oppressed, cries out, and is delivered",
+      "Israel prospers, appoints a king, and expands territory",
+      "Israel builds the temple, loses it, and rebuilds it",
+      "Israel leaves exile, conquers Canaan, and returns"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 296,
+    "topic": "Monarchy",
+    "prompt": "Why is the Davidic covenant important in the Hebrew Bible? (Set 50)",
+    "options": [
+      "It promises an enduring royal line connected with David",
+      "It replaces the covenant with Abraham entirely",
+      "It ends prophetic critique of kingship",
+      "It abolishes the need for temple worship"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 297,
+    "topic": "Prophecy",
+    "prompt": "What is the central role of a prophet in Israelite tradition? (Set 50)",
+    "options": [
+      "To communicate and apply the word of God to the covenant community",
+      "To serve as a military commander in every generation",
+      "To replace the priests in temple sacrifices",
+      "To write only predictions about the distant future"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 298,
+    "topic": "Isaiah",
+    "prompt": "Which event is most directly tied to the fall of Jerusalem? (Set 50)",
+    "options": [
+      "The Babylonian conquest in 586 BCE",
+      "The Assyrian conquest of Samaria in 722 BCE",
+      "The Persian decree in 539 BCE",
+      "The division of the kingdom in 931 BCE"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 299,
+    "topic": "Wisdom Literature",
+    "prompt": "What is a major theme in Proverbs? (Set 50)",
+    "options": [
+      "Wise living grounded in the fear of the Lord",
+      "Royal conquest as the highest virtue",
+      "Temple sacrifice as the only path to justice",
+      "Prophetic visions of apocalyptic beasts"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 300,
+    "topic": "Psalms",
+    "prompt": "What is a lament psalm designed to do? (Set 50)",
+    "options": [
+      "Express distress, petition God, and move toward trust",
+      "Celebrate military victory only",
+      "Record a king\u2019s legal code",
+      "Summarize a prophetic lawsuit"
+    ],
+    "answer": 0
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "quiz-arena-v10-5-cloud-merge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quiz Arena V10.5 merged cloud starter with Railway-ready deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.5"
+  }
+}

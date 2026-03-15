@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Arena V10.5 Cloud Merge</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="shell">
+    <section class="hero card">
+      <div>
+        <p class="eyebrow">Quiz Arena V10.5</p>
+        <h1>Polished frontend + cloud-ready deployment path</h1>
+        <p class="muted">Use this build as your online base. It includes ranked queue, friends, analytics, and a cleaner battle UI.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="showLogin" class="btn primary">Login</button>
+        <button id="showRegister" class="btn ghost">Register</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card auth-card">
+        <h2>Account</h2>
+        <div id="authPanel"></div>
+      </div>
+
+      <div class="card dashboard-card">
+        <div class="row space-between">
+          <h2>Dashboard</h2>
+          <span id="statusPill" class="pill">Not logged in</span>
+        </div>
+        <div id="meBox" class="stat-grid"></div>
+        <div class="row wrap gap">
+          <button id="queueBtn" class="btn primary" disabled>Join Ranked Queue</button>
+          <button id="loadQuestionsBtn" class="btn ghost" disabled>Load Solo Questions</button>
+          <button id="logoutBtn" class="btn subtle" disabled>Logout</button>
+        </div>
+        <div id="battleBox" class="battle hidden"></div>
+      </div>
+    </section>
+
+    <section class="grid lower">
+      <div class="card">
+        <div class="row space-between"><h2>Leaderboard</h2><button id="leaderboardBtn" class="btn subtle" disabled>Refresh</button></div>
+        <div id="leaderboard"></div>
+      </div>
+      <div class="card">
+        <div class="row space-between"><h2>Friends</h2><button id="friendsBtn" class="btn subtle" disabled>Refresh</button></div>
+        <div class="row gap wrap">
+          <input id="friendEmail" class="input" placeholder="friend email" />
+          <button id="requestBtn" class="btn ghost" disabled>Send request</button>
+        </div>
+        <div id="friendsBox"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row space-between"><h2>Recent Matches</h2><button id="matchesBtn" class="btn subtle" disabled>Refresh</button></div>
+      <div id="matchesBox"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
